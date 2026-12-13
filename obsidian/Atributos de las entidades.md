@@ -72,7 +72,7 @@ Cuota de Honorario
 - pagada (true/false)
 
 Contrato
-- **id_cita**
+- **id_caso**
 - **id_empleado** (que atendio al cliente)
 - fecha_vencimiento
 - estado (borrador, enviado, negociación, vigente, suspendido, finalizado, rescindido, rechazado, vencido, anulado)
@@ -90,6 +90,7 @@ Expediente
 - id_empleado (abogado asignado)
 
 Movimiento
+- **id_expediente**
 - descripcion
 
 Archivo
@@ -97,10 +98,6 @@ Archivo
 - descripcion
 - tipo (png, jpge, docx, pdf, mp3, mp4)
 - link
-
-Archivos por movimiento
-- **id_movimiento**
-- **id_archivo**
 
 Tarea
 - nombre
