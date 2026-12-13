@@ -1,6 +1,20 @@
 Cliente
+Captacion
+Cita
 Empleado
+Rol
+Usuario
 Contraparte
+Caso
+Contrato
+Servicio
+Honorario
+Cuota de Honorario
+Expediente
+Movimiento
+Archivo
+Tarea
+Notificacion
 
 - el cliente es agregado al sistema cuando se le agenda una cita al mismo
 - una captacion puede identificarse en el momento que el cliente potencial decide agendar una cita

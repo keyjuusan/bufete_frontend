@@ -2,7 +2,7 @@
 - puede agendar clientes
 
 *IMPORTANTE:
-El abogado no debe tener problemas para acceder al sistema, enterarse(notificaciones del sistema) de cualquier eventualidad que le corresponda o utilizar cualquiera de las funcionalidades que tiene permitida, ya que son los que aportan capital al bufete.*
+El Socio no debe tener problemas para acceder al sistema, enterarse(notificaciones del sistema) de cualquier eventualidad que le corresponda o utilizar cualquiera de las funcionalidades que tiene permitida, ya que son los que aportan capital al bufete.*
 
 ### Ejecutivo
 - puede agendar clientes
