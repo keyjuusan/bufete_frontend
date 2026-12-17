@@ -31,7 +31,7 @@ Contraparte
 - rol (demandado, demandante, denunciado, querellado, deudor, acreedor, empleador, trabajador,)
 Empleado
 - **id_persona**
-- estado_civil
+- estado_civil (Soltero/a, Casado/a, Conviviente civil, Divorciado/a, Viudo/a, Separado/a judicialmente)
 - estado (activo, suspendido, desvinculado)
 
 Captacion
