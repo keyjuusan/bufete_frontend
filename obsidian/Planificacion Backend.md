@@ -1,4 +1,4 @@
-
+****
 Elegi Django por que me ahorra implementacion gracias a su arquitectura
 
 ### Persistencia de datos
